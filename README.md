@@ -1,29 +1,21 @@
-# Hi, I'm Riya Jaiswal 👋
+# Hi, I'm Riya 👋
 
-**Data Scientist & ML Engineer** building production-style ML systems — from recommendation engines to forecasting models and decision-support simulations.
+I got hooked on machine learning during a college project — the moment a model I built actually predicted something correctly, I was in. Since then I've been building ML systems that go past the notebook stage: real APIs, real databases, real event tracking.
 
-- 🔭 Currently building: production-grade ML systems with real APIs, databases, and event tracking (not just notebooks)
-- 🌱 Focused on: recommendation systems, time-series forecasting, and applied game theory for business decisions
-- 💬 Ask me about: FastAPI + ML model deployment, recommendation systems, forecasting pipelines
-- 📫 Reach me: [LinkedIn](https://linkedin.com/in/riya-jaiswal-06a153303) · riyajaiswal.im23@rvce.edu.in
+**Currently working through:** recommendation systems, time-series forecasting, and applied game theory for business decisions.
 
----
+### A project I'm proud of
 
-### 🚀 Featured Project
+**[reco-electronics](https://github.com/RIYAJAISWAL10/reco-electronics)** — an electronics recommendation system (FastAPI + PostgreSQL + Docker). The interesting problem here was the classic **cold-start problem** — what do you recommend to a brand-new user or a brand-new product with zero interaction history? I handled it with a hybrid approach: fall back to content-based similarity until there's enough interaction data for collaborative filtering to take over.
 
-**[reco-electronics](https://github.com/RIYAJAISWAL10/reco-electronics)**
-Production-style electronics recommendation system — FastAPI + PostgreSQL + Docker, with event tracking and hybrid recommendation logic.
+### Other things I've built
 
-### 📂 Other Projects
+- **[acp-gateway](https://github.com/RIYAJAISWAL10/acp-gateway)** — a FastAPI API gateway with Postgres, Redis, API-key auth and rate limiting
+- **[SALESFORECASTING-](https://github.com/RIYAJAISWAL10/SALESFORECASTING-)** — time-series sales forecasting using ML regression models
+- **[SMART-COLLEGE-PREDICTOR-FOR-JEE-STUDENTS](https://github.com/RIYAJAISWAL10/SMART-COLLEGE-PREDICTOR-FOR-JEE-STUDENTS)** — an ML-based college predictor for JEE students
+- **[NEGOTIATION-STRATEGY-IN-BUSINESS-USING-GAMETHEORY](https://github.com/RIYAJAISWAL10/NEGOTIATION-STRATEGY-IN-BUSINESS-USING-GAMETHEORY)** — a game theory simulation for optimal negotiation strategy
 
-- **[acp-gateway](https://github.com/RIYAJAISWAL10/acp-gateway)** — FastAPI API gateway with Postgres, Redis, API-key auth & rate limiting
-- **[SALESFORECASTING-](https://github.com/RIYAJAISWAL10/SALESFORECASTING-)** — Time-series sales forecasting using ML regression models
-- **[SMART-COLLEGE-PREDICTOR-FOR-JEE-STUDENTS](https://github.com/RIYAJAISWAL10/SMART-COLLEGE-PREDICTOR-FOR-JEE-STUDENTS)** — ML-based college predictor for JEE students
-- **[NEGOTIATION-STRATEGY-IN-BUSINESS-USING-GAMETHEORY](https://github.com/RIYAJAISWAL10/NEGOTIATION-STRATEGY-IN-BUSINESS-USING-GAMETHEORY)** — Game theory simulation for optimal negotiation strategy
-
----
-
-### 🛠️ Tech Stack
+### Tools I reach for
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -31,4 +23,6 @@ Production-style electronics recommendation system — FastAPI + PostgreSQL + Do
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
+### Reach me
 
+[LinkedIn](https://linkedin.com/in/riya-jaiswal-06a153303) · riyajaiswal.im23@rvce.edu.in
