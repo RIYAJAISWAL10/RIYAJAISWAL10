@@ -5,7 +5,7 @@
 - 🔭 Currently building: production-grade ML systems with real APIs, databases, and event tracking (not just notebooks)
 - 🌱 Focused on: recommendation systems, time-series forecasting, and applied game theory for business decisions
 - 💬 Ask me about: FastAPI + ML model deployment, recommendation systems, forecasting pipelines
-- 📫 Reach me: *(add your email or LinkedIn here)*
+- 📫 Reach me: [LinkedIn](https://linkedin.com/in/riya-jaiswal-06a153303) · riyajaiswal.im23@rvce.edu.in
 
 ---
 
@@ -34,3 +34,4 @@ Production-style electronics recommendation system — FastAPI + PostgreSQL + Do
 ### 📊 GitHub Stats
 
 ![Riya's GitHub stats](https://github-readme-stats.vercel.app/api?username=RIYAJAISWAL10&show_icons=true&theme=default)
+
